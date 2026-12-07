@@ -1,0 +1,28 @@
+# Generated data
+*.dat
+*.gnu
+
+# Raw output of the molecular dynamics runs: several hundred MB, kept only on my computer
+practical9/**/trajectory.xyz
+practical9/**/velocity.xyz
+practical9/**/parsed_log_traj.xyz
+# Copies of the same outputs, stored in folders named after cluster job numbers
+practical9/**/[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]/
+
+# Course handouts and scripts written by others (not mine to share)
+practical*/*.pdf
+practical9/proj11/bulma.py
+practical9/proj11/vegeta.py
+practical9/proj11/flying_nimbus.py
+
+# Scripts that contain cluster account paths
+practical4/utils/download.bat
+
+# Logs, editors and operating system
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/
+.idea/
